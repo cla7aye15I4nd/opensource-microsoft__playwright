@@ -4893,6 +4893,8 @@ subsystem, add a row to the Subsystems table. Then update this file:
 | `SI-008` | `library/signals.spec.ts` | signals › should kill the browser on SIGINT + SIGTERM |
 | `SI-009` | `library/signals.spec.ts` | signals › should kill the browser on SIGTERM + SIGINT |
 | `SI-010` | `library/signals.spec.ts` | signals › should not prevent default SIGTERM handling after browser close |
+| `SI-011` | `library/signals.spec.ts` | signals › should handle SIGINT as the run-server browser exits |
+| `SI-012` | `library/signals.spec.ts` | signals › should exit run-server with a running browser on SIGTERM |
 
 ### SL — Slow motion
 
